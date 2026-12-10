@@ -63,6 +63,7 @@ button, select, input { font-family: inherit; }
  }
  body:has(.game) .stage-label { display:none; }
  body:has(.game) #controls {
+  align-self:stretch;
   min-height:0;
   overflow-y:auto;
   overscroll-behavior:contain;
@@ -86,6 +87,7 @@ button, select, input { font-family: inherit; }
 }
 @media (max-height: 720px) and (max-width: 740px) and (orientation: portrait) {
  body:has(.game) .stage canvas { width:min(100%, clamp(128px, 33dvh, 232px)); }
+ body:has(.game #basket-items) .stage canvas { width:min(100%, clamp(130px, 25dvh, 190px)); }
 }
 @media (orientation: landscape) and (max-height: 540px) {
  body:has(.game) .game {
